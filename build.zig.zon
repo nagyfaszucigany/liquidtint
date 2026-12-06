@@ -1,0 +1,13 @@
+.{
+    .name = .veilserver,
+    .version = "1.0.0",
+    .fingerprint = 0x6634b016de0d3e5b,
+    .minimum_zig_version = "0.15.1",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "test",
+        "vendor",
+    },
+}
